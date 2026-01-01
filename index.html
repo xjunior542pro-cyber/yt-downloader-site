@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background wallpaper layer -->
+  <div class="bg-wallpaper"></div>
+  <div class="bg-overlay"></div>
+
+  <div class="container">
+    <h1>🎬 YouTube Downloader</h1>
+
+    <!-- Video preview -->
+    <div id="preview" class="preview hidden">
+      <img id="thumbnail" />
+      <p id="videoTitle"></p>
+    </div>
+
+    <input
+      type="text"
+      id="query"
+      placeholder="Paste YouTube link or search..."
+    />
+
+    <button onclick="download()">Download</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* 🔥 Wallpaper background */
+.bg-wallpaper {
+  position: fixed;
+  inset: 0;
+  background-image: url("https://files.catbox.moe/gwv70s.jpeg"); /* ← PUT YOUR IMAGE HERE */
+  background-size: cover;
+  background-position: center;
+  filter: blur(6px) scale(1.1);
+  z-index: -2;
+}
+
+/* Dark overlay */
+.bg-overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom right,
+    rgba(2, 6, 23, 0.85),
+    rgba(15, 23, 42, 0.9)
+  );
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(2, 6, 23, 0.75);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  text-align: center;
+  margin: auto;
+  margin-top: 10vh;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* 🎬 Preview card */
+.preview {
+  margin-bottom: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #020617;
+}
+
+.preview img {
+  width: 100%;
+  display: block;
+}
+
+.preview p {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 14px;
+}
